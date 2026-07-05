@@ -1,0 +1,23 @@
+.archive-grid-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.archive-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--grid-gap);
+  flex: 1;
+}
+
+.archive-grid>* {
+  aspect-ratio: var(--card-aspect-ratio);
+}
+
+/* CSS变量 */
+:root {
+  --grid-gap: 10px;
+  --card-aspect-ratio: 1 / 1.25;
+}

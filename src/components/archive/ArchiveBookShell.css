@@ -1,0 +1,30 @@
+.archive-book-shell {
+  width: var(--list-panel-width-percent);
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  flex: 1;
+  background-color: var(--sidebar-bg);
+  border-radius: var(--list-panel-border-radius);
+  padding: var(--list-panel-padding);
+  box-sizing: border-box;
+  margin-bottom: env(safe-area-inset-bottom);
+}
+
+/* CSS变量定义来自archiveLayout.ts */
+:root {
+  --content-max-width: 430px;
+  --list-panel-width-percent: 94%;
+  --list-panel-border-radius: 18px;
+  --list-panel-padding: 12px;
+  --grid-gap: 10px;
+  --sidebar-width: 72px;
+  --sidebar-grid-gap: 20px;
+  --filter-btn-gap: 14px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --content-max-width: 720px;
+    --grid-gap: 14px;
+  }
+}

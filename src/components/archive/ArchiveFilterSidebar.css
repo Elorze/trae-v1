@@ -1,0 +1,82 @@
+.place-filter-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+  background: var(--card-bg);
+  color: var(--text-primary);
+}
+
+.place-filter-input:focus {
+  border-color: var(--filter-btn-active-bg);
+}
+
+.archive-filter-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--filter-btn-gap);
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  flex-shrink: 0;
+  padding-top: 12px;
+}
+
+.filter-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 8px;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--filter-btn-default-bg);
+  color: var(--filter-btn-default-text);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 12px;
+  box-shadow: 0 2px 6px var(--card-shadow);
+}
+
+.filter-btn:hover {
+  background-color: var(--nav-btn-hover);
+  color: var(--filter-btn-active-text);
+}
+
+.filter-btn.active {
+  background-color: var(--filter-btn-active-bg);
+  color: var(--filter-btn-active-text);
+}
+
+.filter-icon {
+  font-size: 20px;
+}
+
+.filter-label {
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .archive-filter-sidebar {
+    min-width: 60px;
+    padding: 8px 0;
+    gap: 8px;
+  }
+
+  .filter-btn {
+    padding: 8px 4px;
+    font-size: 10px;
+  }
+
+  .filter-icon {
+    font-size: 16px;
+  }
+
+  .place-filter-input {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+}
